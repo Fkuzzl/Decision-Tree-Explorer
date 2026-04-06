@@ -4,171 +4,781 @@
       "id": "tree_01",
       "title": "Analytical Style Mapper",
       "questions": [
-        "Do you start with measurable goals?",
-        "Do you prioritize evidence over intuition?",
-        "Do you break large tasks into small checkpoints?",
-        "Do you validate assumptions before execution?",
-        "Do you revisit decisions after new data appears?",
-        "Do you compare multiple alternatives before choosing?",
-        "Do you track progress with explicit metrics?",
-        "Do you prefer repeatable frameworks?",
-        "Do you document key trade-offs?",
-        "Do you optimize for long-term consistency?"
+        {
+          "id": "q1",
+          "text": "Do you start with measurable goals?",
+          "weight": 0.4,
+          "tier": "major"
+        },
+        {
+          "id": "q2",
+          "text": "Do you prioritize evidence over intuition?",
+          "weight": 0.4,
+          "tier": "major"
+        },
+        {
+          "id": "q3",
+          "text": "Do you break large tasks into small checkpoints?",
+          "weight": 0.25,
+          "tier": "major"
+        },
+        {
+          "id": "q4",
+          "text": "Do you validate assumptions before execution?",
+          "weight": 0.25,
+          "tier": "major"
+        },
+        {
+          "id": "q5",
+          "text": "Do you revisit decisions after new data appears?",
+          "weight": 0.12,
+          "tier": "tie-breaker"
+        },
+        {
+          "id": "q6",
+          "text": "Do you compare multiple alternatives before choosing?",
+          "weight": 0.12,
+          "tier": "tie-breaker"
+        },
+        {
+          "id": "q7",
+          "text": "Do you track progress with explicit metrics?",
+          "weight": 0.12,
+          "tier": "tie-breaker"
+        },
+        {
+          "id": "q8",
+          "text": "Do you prefer repeatable frameworks?",
+          "weight": 0.05,
+          "tier": "tie-breaker"
+        },
+        {
+          "id": "q9",
+          "text": "Do you document key trade-offs?",
+          "weight": 0.05,
+          "tier": "tie-breaker"
+        },
+        {
+          "id": "q10",
+          "text": "Do you optimize for long-term consistency?",
+          "weight": 0.05,
+          "tier": "tie-breaker"
+        }
       ],
-      "outcomes": ["Structured Planner", "Data-Driven Explorer", "Balanced Strategist", "Adaptive Evaluator", "System Thinker", "Pragmatic Optimizer"]
+      "outcomes": [
+        "Structured Planner",
+        "Data-Driven Explorer",
+        "Balanced Strategist",
+        "Adaptive Evaluator",
+        "System Thinker",
+        "Pragmatic Optimizer"
+      ],
+      "metadata": {
+        "category": "Analytical Style Mapper",
+        "accentColor": "#3da2ff"
+      }
     },
     {
       "id": "tree_02",
       "title": "Collaboration Preference Mapper",
       "questions": [
-        "Do you prefer synchronous discussions?",
-        "Do you enjoy shared brainstorming sessions?",
-        "Do you like rotating responsibilities in a team?",
-        "Do you ask for peer feedback early?",
-        "Do you summarize agreements after meetings?",
-        "Do you prefer clear role boundaries?",
-        "Do you resolve conflicts through structured dialogue?",
-        "Do you value consensus over speed?",
-        "Do you proactively align expectations?",
-        "Do you mentor others during projects?"
+        {
+          "id": "q1",
+          "text": "Do you prefer synchronous discussions?",
+          "weight": 0.4,
+          "tier": "major"
+        },
+        {
+          "id": "q2",
+          "text": "Do you enjoy shared brainstorming sessions?",
+          "weight": 0.4,
+          "tier": "major"
+        },
+        {
+          "id": "q3",
+          "text": "Do you like rotating responsibilities in a team?",
+          "weight": 0.25,
+          "tier": "major"
+        },
+        {
+          "id": "q4",
+          "text": "Do you ask for peer feedback early?",
+          "weight": 0.25,
+          "tier": "major"
+        },
+        {
+          "id": "q5",
+          "text": "Do you summarize agreements after meetings?",
+          "weight": 0.12,
+          "tier": "tie-breaker"
+        },
+        {
+          "id": "q6",
+          "text": "Do you prefer clear role boundaries?",
+          "weight": 0.12,
+          "tier": "tie-breaker"
+        },
+        {
+          "id": "q7",
+          "text": "Do you resolve conflicts through structured dialogue?",
+          "weight": 0.12,
+          "tier": "tie-breaker"
+        },
+        {
+          "id": "q8",
+          "text": "Do you value consensus over speed?",
+          "weight": 0.05,
+          "tier": "tie-breaker"
+        },
+        {
+          "id": "q9",
+          "text": "Do you proactively align expectations?",
+          "weight": 0.05,
+          "tier": "tie-breaker"
+        },
+        {
+          "id": "q10",
+          "text": "Do you mentor others during projects?",
+          "weight": 0.05,
+          "tier": "tie-breaker"
+        }
       ],
-      "outcomes": ["Team Connector", "Consensus Builder", "Independent Collaborator", "Facilitated Coordinator", "Mentor-Driven Partner", "Execution Ally"]
+      "outcomes": [
+        "Team Connector",
+        "Consensus Builder",
+        "Independent Collaborator",
+        "Facilitated Coordinator",
+        "Mentor-Driven Partner",
+        "Execution Ally"
+      ],
+      "metadata": {
+        "category": "Collaboration Preference Mapper",
+        "accentColor": "#39d98a"
+      }
     },
     {
       "id": "tree_03",
       "title": "Learning Strategy Mapper",
       "questions": [
-        "Do you learn best by doing?",
-        "Do you prefer visual examples over text-only materials?",
-        "Do you review mistakes immediately after practice?",
-        "Do you use spaced repetition for retention?",
-        "Do you set weekly learning milestones?",
-        "Do you test understanding by teaching others?",
-        "Do you compare sources before accepting concepts?",
-        "Do you revise your study plan periodically?",
-        "Do you focus on fundamentals before tools?",
-        "Do you track learning outcomes in a journal?"
+        {
+          "id": "q1",
+          "text": "Do you learn best by doing?",
+          "weight": 0.4,
+          "tier": "major"
+        },
+        {
+          "id": "q2",
+          "text": "Do you prefer visual examples over text-only materials?",
+          "weight": 0.4,
+          "tier": "major"
+        },
+        {
+          "id": "q3",
+          "text": "Do you review mistakes immediately after practice?",
+          "weight": 0.25,
+          "tier": "major"
+        },
+        {
+          "id": "q4",
+          "text": "Do you use spaced repetition for retention?",
+          "weight": 0.25,
+          "tier": "major"
+        },
+        {
+          "id": "q5",
+          "text": "Do you set weekly learning milestones?",
+          "weight": 0.12,
+          "tier": "tie-breaker"
+        },
+        {
+          "id": "q6",
+          "text": "Do you test understanding by teaching others?",
+          "weight": 0.12,
+          "tier": "tie-breaker"
+        },
+        {
+          "id": "q7",
+          "text": "Do you compare sources before accepting concepts?",
+          "weight": 0.12,
+          "tier": "tie-breaker"
+        },
+        {
+          "id": "q8",
+          "text": "Do you revise your study plan periodically?",
+          "weight": 0.05,
+          "tier": "tie-breaker"
+        },
+        {
+          "id": "q9",
+          "text": "Do you focus on fundamentals before tools?",
+          "weight": 0.05,
+          "tier": "tie-breaker"
+        },
+        {
+          "id": "q10",
+          "text": "Do you track learning outcomes in a journal?",
+          "weight": 0.05,
+          "tier": "tie-breaker"
+        }
       ],
-      "outcomes": ["Hands-On Learner", "Reflective Improver", "Methodical Scholar", "Iterative Learner", "Concept Architect", "Practice-First Explorer"]
+      "outcomes": [
+        "Hands-On Learner",
+        "Reflective Improver",
+        "Methodical Scholar",
+        "Iterative Learner",
+        "Concept Architect",
+        "Practice-First Explorer"
+      ],
+      "metadata": {
+        "category": "Learning Strategy Mapper",
+        "accentColor": "#8c7bff"
+      }
     },
     {
       "id": "tree_04",
       "title": "Project Execution Mapper",
       "questions": [
-        "Do you define scope before implementation?",
-        "Do you estimate effort with buffers?",
-        "Do you prioritize risks early?",
-        "Do you split work into iterative releases?",
-        "Do you validate quality continuously?",
-        "Do you keep dependencies visible?",
-        "Do you maintain a clear done-criteria list?",
-        "Do you communicate blockers immediately?",
-        "Do you review outcomes against initial goals?",
-        "Do you archive lessons learned after completion?"
+        {
+          "id": "q1",
+          "text": "Do you define scope before implementation?",
+          "weight": 0.4,
+          "tier": "major"
+        },
+        {
+          "id": "q2",
+          "text": "Do you estimate effort with buffers?",
+          "weight": 0.4,
+          "tier": "major"
+        },
+        {
+          "id": "q3",
+          "text": "Do you prioritize risks early?",
+          "weight": 0.25,
+          "tier": "major"
+        },
+        {
+          "id": "q4",
+          "text": "Do you split work into iterative releases?",
+          "weight": 0.25,
+          "tier": "major"
+        },
+        {
+          "id": "q5",
+          "text": "Do you validate quality continuously?",
+          "weight": 0.12,
+          "tier": "tie-breaker"
+        },
+        {
+          "id": "q6",
+          "text": "Do you keep dependencies visible?",
+          "weight": 0.12,
+          "tier": "tie-breaker"
+        },
+        {
+          "id": "q7",
+          "text": "Do you maintain a clear done-criteria list?",
+          "weight": 0.12,
+          "tier": "tie-breaker"
+        },
+        {
+          "id": "q8",
+          "text": "Do you communicate blockers immediately?",
+          "weight": 0.05,
+          "tier": "tie-breaker"
+        },
+        {
+          "id": "q9",
+          "text": "Do you review outcomes against initial goals?",
+          "weight": 0.05,
+          "tier": "tie-breaker"
+        },
+        {
+          "id": "q10",
+          "text": "Do you archive lessons learned after completion?",
+          "weight": 0.05,
+          "tier": "tie-breaker"
+        }
       ],
-      "outcomes": ["Reliable Executor", "Incremental Builder", "Risk-Aware Operator", "Delivery Specialist", "Quality Navigator", "Outcome Finisher"]
+      "outcomes": [
+        "Reliable Executor",
+        "Incremental Builder",
+        "Risk-Aware Operator",
+        "Delivery Specialist",
+        "Quality Navigator",
+        "Outcome Finisher"
+      ],
+      "metadata": {
+        "category": "Project Execution Mapper",
+        "accentColor": "#27c6ff"
+      }
     },
     {
       "id": "tree_05",
       "title": "Communication Path Mapper",
       "questions": [
-        "Do you prefer concise summaries first?",
-        "Do you adapt message style to audience context?",
-        "Do you ask clarifying questions before responding?",
-        "Do you confirm understanding with examples?",
-        "Do you document decisions in writing?",
-        "Do you separate facts from interpretations clearly?",
-        "Do you provide context before details?",
-        "Do you revisit unresolved points proactively?",
-        "Do you emphasize next steps explicitly?",
-        "Do you balance precision with readability?"
+        {
+          "id": "q1",
+          "text": "Do you prefer concise summaries first?",
+          "weight": 0.4,
+          "tier": "major"
+        },
+        {
+          "id": "q2",
+          "text": "Do you adapt message style to audience context?",
+          "weight": 0.4,
+          "tier": "major"
+        },
+        {
+          "id": "q3",
+          "text": "Do you ask clarifying questions before responding?",
+          "weight": 0.25,
+          "tier": "major"
+        },
+        {
+          "id": "q4",
+          "text": "Do you confirm understanding with examples?",
+          "weight": 0.25,
+          "tier": "major"
+        },
+        {
+          "id": "q5",
+          "text": "Do you document decisions in writing?",
+          "weight": 0.12,
+          "tier": "tie-breaker"
+        },
+        {
+          "id": "q6",
+          "text": "Do you separate facts from interpretations clearly?",
+          "weight": 0.12,
+          "tier": "tie-breaker"
+        },
+        {
+          "id": "q7",
+          "text": "Do you provide context before details?",
+          "weight": 0.12,
+          "tier": "tie-breaker"
+        },
+        {
+          "id": "q8",
+          "text": "Do you revisit unresolved points proactively?",
+          "weight": 0.05,
+          "tier": "tie-breaker"
+        },
+        {
+          "id": "q9",
+          "text": "Do you emphasize next steps explicitly?",
+          "weight": 0.05,
+          "tier": "tie-breaker"
+        },
+        {
+          "id": "q10",
+          "text": "Do you balance precision with readability?",
+          "weight": 0.05,
+          "tier": "tie-breaker"
+        }
       ],
-      "outcomes": ["Clarity Communicator", "Context Translator", "Precision Narrator", "Action-Oriented Speaker", "Audience Adapter", "Structured Messenger"]
+      "outcomes": [
+        "Clarity Communicator",
+        "Context Translator",
+        "Precision Narrator",
+        "Action-Oriented Speaker",
+        "Audience Adapter",
+        "Structured Messenger"
+      ],
+      "metadata": {
+        "category": "Communication Path Mapper",
+        "accentColor": "#43b5ff"
+      }
     },
     {
       "id": "tree_06",
       "title": "Risk Decision Mapper",
       "questions": [
-        "Do you quantify downside before upside?",
-        "Do you define acceptable risk thresholds?",
-        "Do you create contingency options in advance?",
-        "Do you reassess risk after each milestone?",
-        "Do you document uncertainty assumptions?",
-        "Do you prefer gradual exposure to uncertainty?",
-        "Do you compare best-case and worst-case outcomes?",
-        "Do you escalate high-impact risks early?",
-        "Do you test small pilots before full rollout?",
-        "Do you retire outdated safeguards regularly?"
+        {
+          "id": "q1",
+          "text": "Do you quantify downside before upside?",
+          "weight": 0.4,
+          "tier": "major"
+        },
+        {
+          "id": "q2",
+          "text": "Do you define acceptable risk thresholds?",
+          "weight": 0.4,
+          "tier": "major"
+        },
+        {
+          "id": "q3",
+          "text": "Do you create contingency options in advance?",
+          "weight": 0.25,
+          "tier": "major"
+        },
+        {
+          "id": "q4",
+          "text": "Do you reassess risk after each milestone?",
+          "weight": 0.25,
+          "tier": "major"
+        },
+        {
+          "id": "q5",
+          "text": "Do you document uncertainty assumptions?",
+          "weight": 0.12,
+          "tier": "tie-breaker"
+        },
+        {
+          "id": "q6",
+          "text": "Do you prefer gradual exposure to uncertainty?",
+          "weight": 0.12,
+          "tier": "tie-breaker"
+        },
+        {
+          "id": "q7",
+          "text": "Do you compare best-case and worst-case outcomes?",
+          "weight": 0.12,
+          "tier": "tie-breaker"
+        },
+        {
+          "id": "q8",
+          "text": "Do you escalate high-impact risks early?",
+          "weight": 0.05,
+          "tier": "tie-breaker"
+        },
+        {
+          "id": "q9",
+          "text": "Do you test small pilots before full rollout?",
+          "weight": 0.05,
+          "tier": "tie-breaker"
+        },
+        {
+          "id": "q10",
+          "text": "Do you retire outdated safeguards regularly?",
+          "weight": 0.05,
+          "tier": "tie-breaker"
+        }
       ],
-      "outcomes": ["Risk Controller", "Guardrail Designer", "Measured Experimenter", "Scenario Planner", "Mitigation Strategist", "Resilience Builder"]
+      "outcomes": [
+        "Risk Controller",
+        "Guardrail Designer",
+        "Measured Experimenter",
+        "Scenario Planner",
+        "Mitigation Strategist",
+        "Resilience Builder"
+      ],
+      "metadata": {
+        "category": "Risk Decision Mapper",
+        "accentColor": "#ff9f43"
+      }
     },
     {
       "id": "tree_07",
       "title": "Planning Behavior Mapper",
       "questions": [
-        "Do you create timeline checkpoints before starting?",
-        "Do you prioritize tasks by impact first?",
-        "Do you reserve time for revision?",
-        "Do you estimate dependencies before scheduling?",
-        "Do you plan for interruptions explicitly?",
-        "Do you re-prioritize weekly?",
-        "Do you close loops on pending decisions quickly?",
-        "Do you review progress against milestones?",
-        "Do you balance urgent and important tasks carefully?",
-        "Do you simplify plans when conditions change?"
+        {
+          "id": "q1",
+          "text": "Do you create timeline checkpoints before starting?",
+          "weight": 0.4,
+          "tier": "major"
+        },
+        {
+          "id": "q2",
+          "text": "Do you prioritize tasks by impact first?",
+          "weight": 0.4,
+          "tier": "major"
+        },
+        {
+          "id": "q3",
+          "text": "Do you reserve time for revision?",
+          "weight": 0.25,
+          "tier": "major"
+        },
+        {
+          "id": "q4",
+          "text": "Do you estimate dependencies before scheduling?",
+          "weight": 0.25,
+          "tier": "major"
+        },
+        {
+          "id": "q5",
+          "text": "Do you plan for interruptions explicitly?",
+          "weight": 0.12,
+          "tier": "tie-breaker"
+        },
+        {
+          "id": "q6",
+          "text": "Do you re-prioritize weekly?",
+          "weight": 0.12,
+          "tier": "tie-breaker"
+        },
+        {
+          "id": "q7",
+          "text": "Do you close loops on pending decisions quickly?",
+          "weight": 0.12,
+          "tier": "tie-breaker"
+        },
+        {
+          "id": "q8",
+          "text": "Do you review progress against milestones?",
+          "weight": 0.05,
+          "tier": "tie-breaker"
+        },
+        {
+          "id": "q9",
+          "text": "Do you balance urgent and important tasks carefully?",
+          "weight": 0.05,
+          "tier": "tie-breaker"
+        },
+        {
+          "id": "q10",
+          "text": "Do you simplify plans when conditions change?",
+          "weight": 0.05,
+          "tier": "tie-breaker"
+        }
       ],
-      "outcomes": ["Timeline Architect", "Adaptive Planner", "Milestone Driver", "Priority Manager", "Focused Organizer", "Flow Stabilizer"]
+      "outcomes": [
+        "Timeline Architect",
+        "Adaptive Planner",
+        "Milestone Driver",
+        "Priority Manager",
+        "Focused Organizer",
+        "Flow Stabilizer"
+      ],
+      "metadata": {
+        "category": "Planning Behavior Mapper",
+        "accentColor": "#7aa2ff"
+      }
     },
     {
       "id": "tree_08",
       "title": "Creative Workflow Mapper",
       "questions": [
-        "Do you ideate broadly before narrowing options?",
-        "Do you prototype concepts early?",
-        "Do you collect external inspiration intentionally?",
-        "Do you iterate based on feedback loops?",
-        "Do you separate idea generation from evaluation?",
-        "Do you preserve discarded concepts for reuse?",
-        "Do you mix structure with exploratory time?",
-        "Do you test unconventional alternatives?",
-        "Do you refine quality through multiple drafts?",
-        "Do you define originality criteria before finalizing?"
+        {
+          "id": "q1",
+          "text": "Do you ideate broadly before narrowing options?",
+          "weight": 0.4,
+          "tier": "major"
+        },
+        {
+          "id": "q2",
+          "text": "Do you prototype concepts early?",
+          "weight": 0.4,
+          "tier": "major"
+        },
+        {
+          "id": "q3",
+          "text": "Do you collect external inspiration intentionally?",
+          "weight": 0.25,
+          "tier": "major"
+        },
+        {
+          "id": "q4",
+          "text": "Do you iterate based on feedback loops?",
+          "weight": 0.25,
+          "tier": "major"
+        },
+        {
+          "id": "q5",
+          "text": "Do you separate idea generation from evaluation?",
+          "weight": 0.12,
+          "tier": "tie-breaker"
+        },
+        {
+          "id": "q6",
+          "text": "Do you preserve discarded concepts for reuse?",
+          "weight": 0.12,
+          "tier": "tie-breaker"
+        },
+        {
+          "id": "q7",
+          "text": "Do you mix structure with exploratory time?",
+          "weight": 0.12,
+          "tier": "tie-breaker"
+        },
+        {
+          "id": "q8",
+          "text": "Do you test unconventional alternatives?",
+          "weight": 0.05,
+          "tier": "tie-breaker"
+        },
+        {
+          "id": "q9",
+          "text": "Do you refine quality through multiple drafts?",
+          "weight": 0.05,
+          "tier": "tie-breaker"
+        },
+        {
+          "id": "q10",
+          "text": "Do you define originality criteria before finalizing?",
+          "weight": 0.05,
+          "tier": "tie-breaker"
+        }
       ],
-      "outcomes": ["Exploratory Creator", "Iterative Designer", "Concept Synthesizer", "Draft Refiner", "Pattern Innovator", "Creative Strategist"]
+      "outcomes": [
+        "Exploratory Creator",
+        "Iterative Designer",
+        "Concept Synthesizer",
+        "Draft Refiner",
+        "Pattern Innovator",
+        "Creative Strategist"
+      ],
+      "metadata": {
+        "category": "Creative Workflow Mapper",
+        "accentColor": "#d17dff"
+      }
     },
     {
       "id": "tree_09",
       "title": "Resource Management Mapper",
       "questions": [
-        "Do you budget time before committing tasks?",
-        "Do you track resource usage continuously?",
-        "Do you reduce waste through periodic review?",
-        "Do you allocate backups for critical activities?",
-        "Do you rebalance resources when priorities shift?",
-        "Do you assess return on effort regularly?",
-        "Do you identify bottlenecks early?",
-        "Do you optimize for sustainability over spikes?",
-        "Do you maintain capacity buffers?",
-        "Do you standardize recurring workflows?"
+        {
+          "id": "q1",
+          "text": "Do you budget time before committing tasks?",
+          "weight": 0.4,
+          "tier": "major"
+        },
+        {
+          "id": "q2",
+          "text": "Do you track resource usage continuously?",
+          "weight": 0.4,
+          "tier": "major"
+        },
+        {
+          "id": "q3",
+          "text": "Do you reduce waste through periodic review?",
+          "weight": 0.25,
+          "tier": "major"
+        },
+        {
+          "id": "q4",
+          "text": "Do you allocate backups for critical activities?",
+          "weight": 0.25,
+          "tier": "major"
+        },
+        {
+          "id": "q5",
+          "text": "Do you rebalance resources when priorities shift?",
+          "weight": 0.12,
+          "tier": "tie-breaker"
+        },
+        {
+          "id": "q6",
+          "text": "Do you assess return on effort regularly?",
+          "weight": 0.12,
+          "tier": "tie-breaker"
+        },
+        {
+          "id": "q7",
+          "text": "Do you identify bottlenecks early?",
+          "weight": 0.12,
+          "tier": "tie-breaker"
+        },
+        {
+          "id": "q8",
+          "text": "Do you optimize for sustainability over spikes?",
+          "weight": 0.05,
+          "tier": "tie-breaker"
+        },
+        {
+          "id": "q9",
+          "text": "Do you maintain capacity buffers?",
+          "weight": 0.05,
+          "tier": "tie-breaker"
+        },
+        {
+          "id": "q10",
+          "text": "Do you standardize recurring workflows?",
+          "weight": 0.05,
+          "tier": "tie-breaker"
+        }
       ],
-      "outcomes": ["Resource Optimizer", "Capacity Planner", "Efficiency Coordinator", "Sustainability Manager", "Bottleneck Resolver", "Throughput Balancer"]
+      "outcomes": [
+        "Resource Optimizer",
+        "Capacity Planner",
+        "Efficiency Coordinator",
+        "Sustainability Manager",
+        "Bottleneck Resolver",
+        "Throughput Balancer"
+      ],
+      "metadata": {
+        "category": "Resource Management Mapper",
+        "accentColor": "#5fc0ff"
+      }
     },
     {
       "id": "tree_10",
       "title": "Adaptability Pattern Mapper",
       "questions": [
-        "Do you reassess plans when new constraints appear?",
-        "Do you remain effective under ambiguity?",
-        "Do you switch strategies when feedback changes?",
-        "Do you retain core objectives during pivots?",
-        "Do you communicate change rationale clearly?",
-        "Do you learn quickly from unexpected outcomes?",
-        "Do you test alternatives before full transition?",
-        "Do you balance stability and flexibility?",
-        "Do you update assumptions continuously?",
-        "Do you convert setbacks into process improvements?"
+        {
+          "id": "q1",
+          "text": "Do you reassess plans when new constraints appear?",
+          "weight": 0.4,
+          "tier": "major"
+        },
+        {
+          "id": "q2",
+          "text": "Do you remain effective under ambiguity?",
+          "weight": 0.4,
+          "tier": "major"
+        },
+        {
+          "id": "q3",
+          "text": "Do you switch strategies when feedback changes?",
+          "weight": 0.25,
+          "tier": "major"
+        },
+        {
+          "id": "q4",
+          "text": "Do you retain core objectives during pivots?",
+          "weight": 0.25,
+          "tier": "major"
+        },
+        {
+          "id": "q5",
+          "text": "Do you use a feedback loop to adjust your next step?",
+          "weight": 0.12,
+          "tier": "tie-breaker"
+        },
+        {
+          "id": "q6",
+          "text": "Do you learn quickly from unexpected outcomes?",
+          "weight": 0.12,
+          "tier": "tie-breaker"
+        },
+        {
+          "id": "q7",
+          "text": "Do you test alternatives before full transition?",
+          "weight": 0.12,
+          "tier": "tie-breaker"
+        },
+        {
+          "id": "q8",
+          "text": "Do you balance stability and flexibility?",
+          "weight": 0.05,
+          "tier": "tie-breaker"
+        },
+        {
+          "id": "q9",
+          "text": "Do you update assumptions continuously?",
+          "weight": 0.05,
+          "tier": "tie-breaker"
+        },
+        {
+          "id": "q10",
+          "text": "Do you convert setbacks into process improvements?",
+          "weight": 0.05,
+          "tier": "tie-breaker"
+        }
       ],
-      "outcomes": ["Adaptive Navigator", "Resilient Improver", "Pivot Strategist", "Change Integrator", "Flexible Operator", "Stability Balancer"]
+      "outcomes": [
+        "Adaptive Navigator",
+        "Resilient Improver",
+        "Pivot Strategist",
+        "Change Integrator",
+        "Flexible Operator",
+        "Stability Balancer"
+      ],
+      "metadata": {
+        "category": "Adaptability Pattern Mapper",
+        "accentColor": "#00c2a8"
+      }
     }
   ]
 }

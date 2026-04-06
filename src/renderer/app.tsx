@@ -16,7 +16,9 @@ type TreeNode = {
   prediction?: string;
   entropy: number;
   gini: number;
+  weight?: number;
   confidence?: string;
+  probabilities?: Array<{ label: string; percentage: number }>;
   children?: Branch[];
 };
 
@@ -35,8 +37,9 @@ type JumpPath = {
 type ScenarioTemplate = {
   id: string;
   title: string;
-  questions: string[];
+  questions: Array<{ id?: string; text: string; weight: number; tier: "major" | "tie-breaker" }>;
   outcomes: string[];
+  metadata?: { category?: string; accentColor?: string };
 };
 
 type ScenarioCollection = {
@@ -46,6 +49,7 @@ type ScenarioCollection = {
 type DecisionTree = {
   id: string;
   title: string;
+  metadata?: { category?: string; accentColor?: string };
   root: TreeNode;
 };
 
@@ -82,113 +86,160 @@ function confidenceFromDepth(depth: number): string {
   return "Low";
 }
 
+function hexToRgba(hexColor: string, alpha: number): string {
+  const clean = hexColor.replace("#", "");
+  const normalized = clean.length === 3 ? clean.split("").map((c) => c + c).join("") : clean;
+  const r = parseInt(normalized.slice(0, 2), 16);
+  const g = parseInt(normalized.slice(2, 4), 16);
+  const b = parseInt(normalized.slice(4, 6), 16);
+  return `rgba(${r}, ${g}, ${b}, ${alpha})`;
+}
+
+function fallbackQuestion(index: number): { text: string; weight: number; tier: "major" | "tie-breaker" } {
+  return {
+    text: `Scenario question ${index + 1}`,
+    weight: index < 2 ? 0.4 : index < 4 ? 0.25 : index < 7 ? 0.12 : 0.05,
+    tier: index < 4 ? "major" : "tie-breaker"
+  };
+}
+
+function pickOutcomeGroup(outcomes: string[], group: number): string[] {
+  const unique = outcomes.length >= 6 ? outcomes : [...outcomes, ...outcomes].slice(0, 6);
+  if (group === 0) return [unique[0], unique[1], unique[2]];
+  if (group === 1) return [unique[1], unique[2], unique[3]];
+  if (group === 2) return [unique[2], unique[3], unique[4]];
+  return [unique[3], unique[4], unique[5]];
+}
+
 function buildScenarioTree(template: ScenarioTemplate): DecisionTree {
   const q = template.questions.slice(0, 10);
   while (q.length < 10) {
-    q.push(`Scenario question ${q.length + 1}`);
+    q.push(fallbackQuestion(q.length));
   }
 
-  const outcomeAt = (key: string): string => {
-    const index = hashString(`${template.id}:${key}`) % template.outcomes.length;
-    return template.outcomes[index];
+  const outcomeAt = (group: number, key: string): { prediction: string; probabilities: Array<{ label: string; percentage: number }> } => {
+    const candidates = pickOutcomeGroup(template.outcomes, group);
+    const index = hashString(`${template.id}:${group}:${key}`) % candidates.length;
+    const ordered = [candidates[index], candidates[(index + 1) % candidates.length], candidates[(index + 2) % candidates.length]];
+    return {
+      prediction: ordered[0],
+      probabilities: [
+        { label: ordered[0], percentage: 85 },
+        { label: ordered[1], percentage: 10 },
+        { label: ordered[2], percentage: 5 }
+      ]
+    };
   };
 
-  const leaf = (key: string, depth: number): TreeNode => ({
-    id: `${template.id}_leaf_${key}`,
-    prediction: outcomeAt(key),
-    entropy: depthEntropy(depth),
-    gini: depthGini(depth),
-    confidence: confidenceFromDepth(depth)
-  });
+  const leaf = (key: string, depth: number, group: number): TreeNode => {
+    const mapped = outcomeAt(group, key);
+    return {
+      id: `${template.id}_leaf_${key}`,
+      prediction: mapped.prediction,
+      probabilities: mapped.probabilities,
+      entropy: depthEntropy(depth),
+      gini: depthGini(depth),
+      confidence: confidenceFromDepth(depth),
+      weight: 0.01
+    };
+  };
 
   const answerPairs = [
     ["Yes", "No"],
-    ["High", "Low"],
-    ["Plan", "Adapt"],
-    ["Detail", "Speed"],
-    ["Optimize", "Balance"]
+    ["Yes", "No"],
+    ["Yes", "No"],
+    ["Yes", "No"],
+    ["Yes", "No"]
   ];
 
   const node10: TreeNode = {
     id: `${template.id}_q10`,
-    question: q[9],
+    question: q[9].text,
+    weight: q[9].weight,
     entropy: depthEntropy(4),
     gini: depthGini(4),
     children: [
-      { answer: answerPairs[4][0], node: leaf("q10_a", 5) },
-      { answer: answerPairs[4][1], node: leaf("q10_b", 5) }
+      { answer: answerPairs[4][0], node: leaf("q10_a", 5, 0) },
+      { answer: answerPairs[4][1], node: leaf("q10_b", 5, 0) }
     ]
   };
 
   const node9: TreeNode = {
     id: `${template.id}_q9`,
-    question: q[8],
+    question: q[8].text,
+    weight: q[8].weight,
     entropy: depthEntropy(3),
     gini: depthGini(3),
     children: [
-      { answer: answerPairs[3][0], node: leaf("q9_a", 4) },
-      { answer: answerPairs[3][1], node: leaf("q9_b", 4) }
+      { answer: answerPairs[3][0], node: leaf("q9_a", 4, 1) },
+      { answer: answerPairs[3][1], node: leaf("q9_b", 4, 1) }
     ]
   };
 
   const node8: TreeNode = {
     id: `${template.id}_q8`,
-    question: q[7],
+    question: q[7].text,
+    weight: q[7].weight,
     entropy: depthEntropy(3),
     gini: depthGini(3),
     children: [
       { answer: answerPairs[3][0], node: node10 },
-      { answer: answerPairs[3][1], node: leaf("q8_b", 4) }
+      { answer: answerPairs[3][1], node: leaf("q8_b", 4, 0) }
     ]
   };
 
   const node7: TreeNode = {
     id: `${template.id}_q7`,
-    question: q[6],
+    question: q[6].text,
+    weight: q[6].weight,
     entropy: depthEntropy(2),
     gini: depthGini(2),
     children: [
-      { answer: answerPairs[2][0], node: leaf("q7_a", 3) },
-      { answer: answerPairs[2][1], node: leaf("q7_b", 3) }
+      { answer: answerPairs[2][0], node: leaf("q7_a", 3, 3) },
+      { answer: answerPairs[2][1], node: leaf("q7_b", 3, 3) }
     ]
   };
 
   const node6: TreeNode = {
     id: `${template.id}_q6`,
-    question: q[5],
+    question: q[5].text,
+    weight: q[5].weight,
     entropy: depthEntropy(2),
     gini: depthGini(2),
     children: [
-      { answer: answerPairs[2][0], node: leaf("q6_a", 3) },
-      { answer: answerPairs[2][1], node: leaf("q6_b", 3) }
+      { answer: answerPairs[2][0], node: leaf("q6_a", 3, 2) },
+      { answer: answerPairs[2][1], node: leaf("q6_b", 3, 2) }
     ]
   };
 
   const node5: TreeNode = {
     id: `${template.id}_q5`,
-    question: q[4],
+    question: q[4].text,
+    weight: q[4].weight,
     entropy: depthEntropy(2),
     gini: depthGini(2),
     children: [
       { answer: answerPairs[2][0], node: node9 },
-      { answer: answerPairs[2][1], node: leaf("q5_b", 3) }
+      { answer: answerPairs[2][1], node: leaf("q5_b", 3, 1) }
     ]
   };
 
   const node4: TreeNode = {
     id: `${template.id}_q4`,
-    question: q[3],
+    question: q[3].text,
+    weight: q[3].weight,
     entropy: depthEntropy(2),
     gini: depthGini(2),
     children: [
       { answer: answerPairs[2][0], node: node8 },
-      { answer: answerPairs[2][1], node: leaf("q4_b", 3) }
+      { answer: answerPairs[2][1], node: leaf("q4_b", 3, 0) }
     ]
   };
 
   const node3: TreeNode = {
     id: `${template.id}_q3`,
-    question: q[2],
+    question: q[2].text,
+    weight: q[2].weight,
     entropy: depthEntropy(1),
     gini: depthGini(1),
     children: [
@@ -199,7 +250,8 @@ function buildScenarioTree(template: ScenarioTemplate): DecisionTree {
 
   const node2: TreeNode = {
     id: `${template.id}_q2`,
-    question: q[1],
+    question: q[1].text,
+    weight: q[1].weight,
     entropy: depthEntropy(1),
     gini: depthGini(1),
     children: [
@@ -210,7 +262,8 @@ function buildScenarioTree(template: ScenarioTemplate): DecisionTree {
 
   const root: TreeNode = {
     id: `${template.id}_q1`,
-    question: q[0],
+    question: q[0].text,
+    weight: q[0].weight,
     entropy: depthEntropy(0),
     gini: depthGini(0),
     children: [
@@ -222,6 +275,7 @@ function buildScenarioTree(template: ScenarioTemplate): DecisionTree {
   return {
     id: template.id,
     title: template.title,
+    metadata: template.metadata,
     root
   };
 }
@@ -508,6 +562,11 @@ function App(): React.ReactElement {
 
   const treeContainerRef = useRef<HTMLDivElement | null>(null);
   const currentDepth = Math.max(pathNodeIds.length - 1, 0);
+  const accentColor = selectedTree.metadata?.accentColor ?? "#3da2ff";
+  const appThemeStyle = {
+    "--active": accentColor,
+    "--active-glow": hexToRgba(accentColor, 0.75)
+  } as React.CSSProperties;
 
   useEffect(() => {
     if (view !== "explorer") {
@@ -566,8 +625,7 @@ function App(): React.ReactElement {
   };
 
   const handleAnswer = (branch: Branch): void => {
-    const previousEntropy = currentNode.entropy;
-    const gain = (previousEntropy - branch.node.entropy).toFixed(2);
+    const gain = (currentNode.weight ?? currentNode.entropy - branch.node.entropy).toFixed(2);
 
     setCurrentNode(branch.node);
     setPathNodeIds((prev: string[]) => [...prev, branch.node.id]);
@@ -584,7 +642,7 @@ function App(): React.ReactElement {
 
   if (view === "index") {
     return (
-      <div className="app-shell index-shell">
+      <div className="app-shell index-shell" style={appThemeStyle}>
         <header className="topbar glass">
           <div>
             <h1>Decision Tree Explorer</h1>
@@ -634,7 +692,7 @@ function App(): React.ReactElement {
   }
 
   return (
-    <div className="app-shell">
+    <div className="app-shell" style={appThemeStyle}>
       <header className="topbar glass">
         <div>
           <h1>Interactive Decision Tree Explorer</h1>
@@ -695,6 +753,11 @@ function App(): React.ReactElement {
             <div className={`prediction ${showPrediction ? "" : "hidden"}`}>
               <p>Prediction Confidence</p>
               <h3>{currentNode.confidence ?? "Unknown"}</h3>
+              <small>
+                {currentNode.probabilities
+                  ? currentNode.probabilities.map((item) => `${item.percentage}% ${item.label}`).join(" • ")
+                  : "Top-3 probabilities available at leaf outcomes"}
+              </small>
             </div>
 
             <div className="question-index-block history-block">
