@@ -1,0 +1,174 @@
+{
+  "scenarios": [
+    {
+      "id": "tree_01",
+      "title": "Analytical Style Mapper",
+      "questions": [
+        "Do you start with measurable goals?",
+        "Do you prioritize evidence over intuition?",
+        "Do you break large tasks into small checkpoints?",
+        "Do you validate assumptions before execution?",
+        "Do you revisit decisions after new data appears?",
+        "Do you compare multiple alternatives before choosing?",
+        "Do you track progress with explicit metrics?",
+        "Do you prefer repeatable frameworks?",
+        "Do you document key trade-offs?",
+        "Do you optimize for long-term consistency?"
+      ],
+      "outcomes": ["Structured Planner", "Data-Driven Explorer", "Balanced Strategist", "Adaptive Evaluator", "System Thinker", "Pragmatic Optimizer"]
+    },
+    {
+      "id": "tree_02",
+      "title": "Collaboration Preference Mapper",
+      "questions": [
+        "Do you prefer synchronous discussions?",
+        "Do you enjoy shared brainstorming sessions?",
+        "Do you like rotating responsibilities in a team?",
+        "Do you ask for peer feedback early?",
+        "Do you summarize agreements after meetings?",
+        "Do you prefer clear role boundaries?",
+        "Do you resolve conflicts through structured dialogue?",
+        "Do you value consensus over speed?",
+        "Do you proactively align expectations?",
+        "Do you mentor others during projects?"
+      ],
+      "outcomes": ["Team Connector", "Consensus Builder", "Independent Collaborator", "Facilitated Coordinator", "Mentor-Driven Partner", "Execution Ally"]
+    },
+    {
+      "id": "tree_03",
+      "title": "Learning Strategy Mapper",
+      "questions": [
+        "Do you learn best by doing?",
+        "Do you prefer visual examples over text-only materials?",
+        "Do you review mistakes immediately after practice?",
+        "Do you use spaced repetition for retention?",
+        "Do you set weekly learning milestones?",
+        "Do you test understanding by teaching others?",
+        "Do you compare sources before accepting concepts?",
+        "Do you revise your study plan periodically?",
+        "Do you focus on fundamentals before tools?",
+        "Do you track learning outcomes in a journal?"
+      ],
+      "outcomes": ["Hands-On Learner", "Reflective Improver", "Methodical Scholar", "Iterative Learner", "Concept Architect", "Practice-First Explorer"]
+    },
+    {
+      "id": "tree_04",
+      "title": "Project Execution Mapper",
+      "questions": [
+        "Do you define scope before implementation?",
+        "Do you estimate effort with buffers?",
+        "Do you prioritize risks early?",
+        "Do you split work into iterative releases?",
+        "Do you validate quality continuously?",
+        "Do you keep dependencies visible?",
+        "Do you maintain a clear done-criteria list?",
+        "Do you communicate blockers immediately?",
+        "Do you review outcomes against initial goals?",
+        "Do you archive lessons learned after completion?"
+      ],
+      "outcomes": ["Reliable Executor", "Incremental Builder", "Risk-Aware Operator", "Delivery Specialist", "Quality Navigator", "Outcome Finisher"]
+    },
+    {
+      "id": "tree_05",
+      "title": "Communication Path Mapper",
+      "questions": [
+        "Do you prefer concise summaries first?",
+        "Do you adapt message style to audience context?",
+        "Do you ask clarifying questions before responding?",
+        "Do you confirm understanding with examples?",
+        "Do you document decisions in writing?",
+        "Do you separate facts from interpretations clearly?",
+        "Do you provide context before details?",
+        "Do you revisit unresolved points proactively?",
+        "Do you emphasize next steps explicitly?",
+        "Do you balance precision with readability?"
+      ],
+      "outcomes": ["Clarity Communicator", "Context Translator", "Precision Narrator", "Action-Oriented Speaker", "Audience Adapter", "Structured Messenger"]
+    },
+    {
+      "id": "tree_06",
+      "title": "Risk Decision Mapper",
+      "questions": [
+        "Do you quantify downside before upside?",
+        "Do you define acceptable risk thresholds?",
+        "Do you create contingency options in advance?",
+        "Do you reassess risk after each milestone?",
+        "Do you document uncertainty assumptions?",
+        "Do you prefer gradual exposure to uncertainty?",
+        "Do you compare best-case and worst-case outcomes?",
+        "Do you escalate high-impact risks early?",
+        "Do you test small pilots before full rollout?",
+        "Do you retire outdated safeguards regularly?"
+      ],
+      "outcomes": ["Risk Controller", "Guardrail Designer", "Measured Experimenter", "Scenario Planner", "Mitigation Strategist", "Resilience Builder"]
+    },
+    {
+      "id": "tree_07",
+      "title": "Planning Behavior Mapper",
+      "questions": [
+        "Do you create timeline checkpoints before starting?",
+        "Do you prioritize tasks by impact first?",
+        "Do you reserve time for revision?",
+        "Do you estimate dependencies before scheduling?",
+        "Do you plan for interruptions explicitly?",
+        "Do you re-prioritize weekly?",
+        "Do you close loops on pending decisions quickly?",
+        "Do you review progress against milestones?",
+        "Do you balance urgent and important tasks carefully?",
+        "Do you simplify plans when conditions change?"
+      ],
+      "outcomes": ["Timeline Architect", "Adaptive Planner", "Milestone Driver", "Priority Manager", "Focused Organizer", "Flow Stabilizer"]
+    },
+    {
+      "id": "tree_08",
+      "title": "Creative Workflow Mapper",
+      "questions": [
+        "Do you ideate broadly before narrowing options?",
+        "Do you prototype concepts early?",
+        "Do you collect external inspiration intentionally?",
+        "Do you iterate based on feedback loops?",
+        "Do you separate idea generation from evaluation?",
+        "Do you preserve discarded concepts for reuse?",
+        "Do you mix structure with exploratory time?",
+        "Do you test unconventional alternatives?",
+        "Do you refine quality through multiple drafts?",
+        "Do you define originality criteria before finalizing?"
+      ],
+      "outcomes": ["Exploratory Creator", "Iterative Designer", "Concept Synthesizer", "Draft Refiner", "Pattern Innovator", "Creative Strategist"]
+    },
+    {
+      "id": "tree_09",
+      "title": "Resource Management Mapper",
+      "questions": [
+        "Do you budget time before committing tasks?",
+        "Do you track resource usage continuously?",
+        "Do you reduce waste through periodic review?",
+        "Do you allocate backups for critical activities?",
+        "Do you rebalance resources when priorities shift?",
+        "Do you assess return on effort regularly?",
+        "Do you identify bottlenecks early?",
+        "Do you optimize for sustainability over spikes?",
+        "Do you maintain capacity buffers?",
+        "Do you standardize recurring workflows?"
+      ],
+      "outcomes": ["Resource Optimizer", "Capacity Planner", "Efficiency Coordinator", "Sustainability Manager", "Bottleneck Resolver", "Throughput Balancer"]
+    },
+    {
+      "id": "tree_10",
+      "title": "Adaptability Pattern Mapper",
+      "questions": [
+        "Do you reassess plans when new constraints appear?",
+        "Do you remain effective under ambiguity?",
+        "Do you switch strategies when feedback changes?",
+        "Do you retain core objectives during pivots?",
+        "Do you communicate change rationale clearly?",
+        "Do you learn quickly from unexpected outcomes?",
+        "Do you test alternatives before full transition?",
+        "Do you balance stability and flexibility?",
+        "Do you update assumptions continuously?",
+        "Do you convert setbacks into process improvements?"
+      ],
+      "outcomes": ["Adaptive Navigator", "Resilient Improver", "Pivot Strategist", "Change Integrator", "Flexible Operator", "Stability Balancer"]
+    }
+  ]
+}
